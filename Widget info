@@ -1,0 +1,9 @@
+cd "C:\Users\pcg.j.toma\OneDrive - COG Financial Services\Desktop\platform-finance-widget"
+
+git init
+git add .
+git commit -m "Initial commit: finance widget scaffold"
+
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/finance-widget.git
+git push -u origin main
